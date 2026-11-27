@@ -5,7 +5,7 @@
 <h3 align="center">Cloud Security • Cybersecurity • Full-Stack Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Cloud+Security+%26+Cybersecurity+%F0%9F%94%90;Full-Stack+Developer+%F0%9F%92%BB;Building+Secure+Cloud+Products+%E2%98%81%EF%B8%8F;Engineering+Ideas+Into+Real+Products+%F0%9F%9A%80;Future+Founder+%7C+BERD+%F0%9F%8C%8D" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Cloud+Security+%26+Cybersecurity+%F0%9F%94%90;Full-Stack+Developer+%F0%9F%92%BB;Building+Secure+Cloud+Products+%E2%98%81%EF%B8%8F;Engineering+Ideas+Into+Real+Products+%F0%9F%9A%80;" />
 </p>
 
 <p align="center">
