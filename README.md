@@ -28,8 +28,6 @@
 
 🚀 Building real-world projects, products & startup ideas
 
-🌍 Aspiring to build a global cybersecurity technology company
-
 📍 Chennai, India
 
 🌐 **Portfolio:** [Visit My Portfolio](https://my-portfolio-bice-tau-wmc7eyp9dk.vercel.app/)
@@ -152,9 +150,5 @@ A collection of experiments, prototypes, innovative ideas, and future product co
 </p>
 
 ---
-
-<p align="center">
-  <b>"Dream Big. Build Bigger. Secure the Future."</b>
-</p>
 
 <h3 align="center">— BERD 🚀</h3>
